@@ -1,387 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kapil Dev Pudasaini</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kapil Dev Pudasaini, cybersecurity student and web developer</title>
+<meta name="description" content="Portfolio of Kapil Dev Pudasaini, a cybersecurity student in Chitwan, Nepal who builds small web security tools.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+<a class="logo" href="index.html">Kapil Dev Pudasaini</a>
+<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="blog/index.html">Blog</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main">
 
-  <!-- CURSOR -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-trail" id="cursorTrail"></div>
-
-  <!-- NOISE OVERLAY -->
-  <div class="noise"></div>
-
-  <!-- NAV -->
-  <nav class="nav" id="nav">
-    <a href="#" class="nav-mark">KD</a>
-    <ul class="nav-list">
-      <li><a href="#about" class="nav-a">About</a></li>
-      <li><a href="#skills" class="nav-a">Skills</a></li>
-      <li><a href="#projects" class="nav-a">Projects</a></li>
-      <li><a href="#journey" class="nav-a">Journey</a></li>
-      <li><a href="#contact" class="nav-a">Contact</a></li>
-    </ul>
-    <button class="menu-btn" id="menuBtn" aria-label="Menu">
-      <span></span><span></span>
-    </button>
-  </nav>
-
-  <!-- MOBILE MENU -->
-  <div class="mobile-menu" id="mobileMenu">
-    <ul>
-      <li><a href="#about" class="mm-link">About</a></li>
-      <li><a href="#skills" class="mm-link">Skills</a></li>
-      <li><a href="#projects" class="mm-link">Projects</a></li>
-      <li><a href="#journey" class="mm-link">Journey</a></li>
-      <li><a href="#contact" class="mm-link">Contact</a></li>
-    </ul>
-  </div>
-
-  <!-- ═══ HERO ═══ -->
-  <section class="hero" id="hero">
-    <div class="hero-bg-text" aria-hidden="true">KAPIL</div>
-
-    <div class="hero-left">
-      <div class="hero-badge slide-up">
-        <span class="badge-dot"></span>
-        Open to opportunities
-      </div>
-      <h1 class="hero-h1 slide-up delay-1">
-        <span class="line-wrap"><span>Kapil</span></span>
-        <span class="line-wrap"><span>Dev</span></span>
-        <span class="line-wrap accent-line"><span>Pudasaini</span></span>
-      </h1>
-      <div class="hero-roles slide-up delay-2">
-        <span>Cybersecurity Student</span>
-        <span class="sep">×</span>
-        <span>Web Developer</span>
-        <span class="sep">×</span>
-        <span>Tech Enthusiast</span>
-      </div>
-    </div>
-
-    <div class="hero-right slide-up delay-3">
-      <p class="hero-desc">
-        Building secure, efficient digital systems from Chitwan, Nepal. Currently in BSc Cybersecurity & Digital Forensics — obsessed with how things break and how to make them unbreakable.
-      </p>
-      <div class="hero-actions">
-        <a href="#projects" class="btn-main">View Work <i class="fas fa-arrow-right"></i></a>
-        <a href="mailto:kapilpudasaini1@gmail.com" class="btn-ghost">Say hello</a>
-      </div>
-      <div class="hero-scroll-hint">
-        <span>Scroll</span>
-        <div class="scroll-line"></div>
-      </div>
-    </div>
-
-    <!-- Floating terminal -->
-    <div class="float-term" id="floatTerm">
-      <div class="ft-bar">
-        <div class="ft-dots">
-          <span class="fdt r"></span><span class="fdt y"></span><span class="fdt g"></span>
-        </div>
-        <span class="ft-title">~/portfolio</span>
-      </div>
-      <div class="ft-body">
-        <div class="ft-line"><span class="ft-ps">❯</span> <span class="ft-cmd" id="typeTarget"></span><span class="ft-cursor">▋</span></div>
-        <div class="ft-output" id="ftOutput"></div>
-      </div>
-    </div>
-
-    <!-- Floating stat cards -->
-    <div class="stat-float sf-1">
-      <div class="sf-num">BSc</div>
-      <div class="sf-label">Cybersecurity</div>
-    </div>
-    <div class="stat-float sf-2">
-      <div class="sf-num">5+</div>
-      <div class="sf-label">Languages</div>
-    </div>
-  </section>
-
-  <!-- ═══ ABOUT ═══ -->
-  <section class="section" id="about">
-    <div class="section-num">01</div>
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-h2 reveal">Who I Am</h2>
-        <div class="section-line reveal"></div>
-      </div>
-      <div class="about-layout">
-        <div class="about-visual reveal">
-          <div class="av-box">
-            <div class="av-inner">
-              <i class="fas fa-shield-halved av-icon"></i>
-              <div class="av-rings">
-                <div class="ring r1"></div>
-                <div class="ring r2"></div>
-                <div class="ring r3"></div>
-              </div>
-            </div>
-            <div class="av-tags">
-              <span><i class="fas fa-graduation-cap"></i> BSc Cybersecurity</span>
-              <span><i class="fas fa-map-marker-alt"></i> Chitwan, Nepal</span>
-              <span><i class="fas fa-terminal"></i> Open to Work</span>
-            </div>
-          </div>
-        </div>
-        <div class="about-copy reveal">
-          <p class="about-lead"> <em>BSc (Hons) Cybersecurity and Digital Forensics</em> student at ISMT College, Chitwan.</p>
-          <p>I have a strong interest in cybersecurity, web development, and game development. I enjoy building real-world projects and learning how systems work — from secure web apps to performance-focused applications.</p>
-          <p>When I'm not coding, I'm deep into <strong>Formula 1 performance data</strong> — finding patterns where others see noise.</p>
-          <p>I'm growing my skills and looking for opportunities to <strong>learn, collaborate, and push my limits</strong> as a developer.</p>
-          <a href="mailto:kapilpudasaini1@gmail.com" class="btn-main" style="margin-top:2rem; display:inline-flex;">Let's talk <i class="fas fa-arrow-right"></i></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ SKILLS ═══ -->
-  <section class="section section-dark" id="skills">
-    <div class="section-num">02</div>
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-h2 reveal">What I Work With</h2>
-        <div class="section-line reveal"></div>
-      </div>
-      <div class="skills-layout">
-        <div class="skill-block reveal">
-          <div class="sk-num">01</div>
-          <div class="sk-icon"><i class="fas fa-globe"></i></div>
-          <h3 class="sk-title">Frontend</h3>
-          <ul class="sk-list">
-            <li><i class="fab fa-html5"></i> HTML5</li>
-            <li><i class="fab fa-css3-alt"></i> CSS3</li>
-            <li><i class="fab fa-js-square"></i> JavaScript</li>
-          </ul>
-        </div>
-        <div class="skill-block reveal delay-1">
-          <div class="sk-num">02</div>
-          <div class="sk-icon"><i class="fas fa-terminal"></i></div>
-          <h3 class="sk-title">Programming</h3>
-          <ul class="sk-list">
-            <li><i class="fas fa-copyright"></i> C</li>
-            <li><i class="fas fa-plus-square"></i> C++</li>
-            <li><i class="fas fa-hashtag"></i> C#</li>
-            <li><i class="fab fa-python"></i> Python</li>
-          </ul>
-        </div>
-        <div class="skill-block reveal delay-2">
-          <div class="sk-num">03</div>
-          <div class="sk-icon"><i class="fas fa-wrench"></i></div>
-          <h3 class="sk-title">Tools</h3>
-          <ul class="sk-list">
-            <li><i class="fab fa-git-alt"></i> Git</li>
-            <li><i class="fab fa-github"></i> GitHub</li>
-            <li><i class="fas fa-code"></i> VS Code</li>
-          </ul>
-        </div>
-        <div class="skill-block reveal delay-3">
-          <div class="sk-num">04</div>
-          <div class="sk-icon"><i class="fas fa-lightbulb"></i></div>
-          <h3 class="sk-title">Interests</h3>
-          <ul class="sk-list">
-            <li><i class="fas fa-shield-halved"></i> Cybersecurity</li>
-            <li><i class="fas fa-laptop-code"></i> Web Dev</li>
-            <li><i class="fas fa-gamepad"></i> Game Dev</li>
-            <li><i class="fas fa-microchip"></i> System Optimization</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ PROJECTS ═══ -->
-  <section class="section" id="projects">
-    <div class="section-num">03</div>
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-h2 reveal">Things I've Built</h2>
-        <div class="section-line reveal"></div>
-        <p class="section-sub reveal">Conceptual and prototype projects showcasing skills in development and cybersecurity.</p>
-      </div>
-      <div class="projects-layout">
-
-        <article class="proj-card reveal">
-          <div class="pc-header">
-            <div class="pc-num">001</div>
-            <div class="pc-links">
-              <a href="" target="_blank" aria-label="Live demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
-              <a href="" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="pc-icon"><i class="fas fa-shield-halved"></i></div>
-          <h3 class="pc-title">KawPeel Protects</h3>
-          <p class="pc-desc">A web-based project demonstrating development and UI design skills with a focus on clean user experience and front-end craftsmanship.</p>
-          <div class="pc-stack">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-        </article>
-
-        <article class="proj-card reveal delay-1">
-          <div class="pc-header">
-            <div class="pc-num">002</div>
-            <div class="pc-links">
-              <a href="https://thisiskawpeel.github.io/cybersafehub/" target="_blank" rel="noopener" aria-label="Live demo"><i class="fas fa-arrow-up-right-from-square"></i></a>
-              <a href="https://github.com/thisiskawpeel" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-          <div class="pc-icon"><i class="fas fa-lock"></i></div>
-          <h3 class="pc-title">CybersafeHub</h3>
-          <p class="pc-desc">Interactive cybersecurity toolkit — analyze password strength, detect phishing attempts, generate secure hashes. Improving online safety one check at a time.</p>
-          <div class="pc-stack">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span>
-          </div>
-        </article>
-
-        <article class="proj-card proj-more reveal delay-2">
-          <div class="pm-inner">
-            <i class="fas fa-plus pm-plus"></i>
-            <h3>More Coming Soon</h3>
-            <p>Actively building. Follow along on GitHub.</p>
-            <a href="https://github.com/thisiskawpeel" target="_blank" rel="noopener" class="btn-ghost" style="margin-top:1.5rem">GitHub Profile <i class="fab fa-github"></i></a>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ JOURNEY ═══ -->
-  <section class="section section-dark" id="journey">
-    <div class="section-num">04</div>
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-h2 reveal">My Path So Far</h2>
-        <div class="section-line reveal"></div>
-      </div>
-      <div class="timeline">
-        <div class="tl-item reveal">
-          <div class="tl-year">2026</div>
-          <div class="tl-bar"><div class="tl-dot"></div></div>
-          <div class="tl-body">
-            <span class="tl-tag">Education</span>
-            <h3>BSc Cybersecurity &amp; Digital Forensics</h3>
-            <p>Enrolled at ISMT College, Chitwan. Studying core concepts in cybersecurity, networking, and digital forensics.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal delay-1">
-          <div class="tl-year">Now</div>
-          <div class="tl-bar"><div class="tl-dot"></div></div>
-          <div class="tl-body">
-            <span class="tl-tag">Learning</span>
-            <h3>Web Development &amp; Programming</h3>
-            <p>Building skills in HTML, CSS, JavaScript, C, C++, C#, and Python through self-study, coursework, and hands-on projects.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal delay-2">
-          <div class="tl-year">Now</div>
-          <div class="tl-bar"><div class="tl-dot"></div></div>
-          <div class="tl-body">
-            <span class="tl-tag">Building</span>
-            <h3>Personal Projects</h3>
-            <p>Developing real-world projects to apply knowledge and build a portfolio. KawPeel Protects is the first of many planned releases.</p>
-          </div>
-        </div>
-        <div class="tl-item reveal delay-3">
-          <div class="tl-year">Now</div>
-          <div class="tl-bar"><div class="tl-dot"></div></div>
-          <div class="tl-body">
-            <span class="tl-tag">Research</span>
-            <h3>Cybersecurity &amp; Threat Intelligence</h3>
-            <p>Diving deeper into attack vectors, defensive techniques, and threat analysis methodologies.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══ CONTACT ═══ -->
-  <section class="section" id="contact">
-    <div class="section-num">05</div>
-    <div class="container">
-      <div class="section-head">
-        <h2 class="section-h2 reveal">Let's Connect</h2>
-        <div class="section-line reveal"></div>
-      </div>
-      <div class="contact-layout">
-        <div class="contact-left reveal">
-          <p class="contact-intro">Open to internships, freelance projects, and collaboration. If you have something interesting — let's talk.</p>
-          <div class="contact-links">
-            <a href="mailto:kapilpudasaini1@gmail.com" class="cl-item">
-              <span class="cl-icon"><i class="fas fa-envelope"></i></span>
-              <div>
-                <span class="cl-label">Email</span>
-                <span class="cl-val">kapilpudasaini1@gmail.com</span>
-              </div>
-              <i class="fas fa-arrow-right cl-arr"></i>
-            </a>
-            <a href="https://github.com/thisiskawpeel" target="_blank" rel="noopener" class="cl-item">
-              <span class="cl-icon"><i class="fab fa-github"></i></span>
-              <div>
-                <span class="cl-label">GitHub</span>
-                <span class="cl-val">github.com/thisiskawpeel</span>
-              </div>
-              <i class="fas fa-arrow-right cl-arr"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/kapil-dev-pudasaini-51756534a" target="_blank" rel="noopener" class="cl-item">
-              <span class="cl-icon"><i class="fab fa-linkedin"></i></span>
-              <div>
-                <span class="cl-label">LinkedIn</span>
-                <span class="cl-val">kapil-dev-pudasaini</span>
-              </div>
-              <i class="fas fa-arrow-right cl-arr"></i>
-            </a>
-          </div>
-        </div>
-        <div class="contact-right reveal delay-1">
-          <form id="cForm" class="cform">
-            <div class="cf-row">
-              <div class="cf-group">
-                <label for="cf-name">Name</label>
-                <input type="text" id="cf-name" placeholder="Your name" required />
-              </div>
-              <div class="cf-group">
-                <label for="cf-email">Email</label>
-                <input type="email" id="cf-email" placeholder="your@email.com" required />
-              </div>
-            </div>
-            <div class="cf-group">
-              <label for="cf-msg">Message</label>
-              <textarea id="cf-msg" rows="5" placeholder="What's on your mind?" required></textarea>
-            </div>
-            <button type="submit" class="btn-main" style="width:100%; justify-content:center;">
-              Send Message <i class="fas fa-paper-plane"></i>
-            </button>
-            <p class="cf-note" id="cfNote"></p>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span class="footer-mark">KD.</span>
-      <p>Designed &amp; built by <span class="acc">Kapil Dev Pudasaini</span> · 2026</p>
-      <p class="footer-sub">BSc Cybersecurity · ISMT College · Nepal</p>
-    </div>
-  </footer>
-
-  <!-- SCROLL TOP -->
-  <button class="stb" id="stb" aria-label="Back to top">
-    <i class="fas fa-chevron-up"></i>
-  </button>
-
-  <script src="script.js"></script>
+<section class="hero"><div class="wrap">
+<h1>I'm Kapil, a cybersecurity student in Chitwan who builds small web security tools.</h1>
+<p class="lead">I study BSc (Hons) Cybersecurity and Digital Forensics at ISMT College. I write HTML, CSS, and JavaScript for the web, and C, C++, C#, and Python for everything else. I am looking for internships and freelance work.</p>
+<p class="actions"><a class="btn" href="projects.html">See my projects</a> <a class="btn alt" href="contact.html">Get in touch</a></p>
+</div></section>
+<section class="block"><div class="wrap">
+<h2>Latest projects</h2>
+<div class="grid2">
+<article class="card"><h3><a href="https://thisiskawpeel.github.io/cybersafehub/" rel="noopener">CybersafeHub</a></h3><p>A browser toolkit that checks password strength, flags phishing signs, and generates secure hashes.</p><p class="tags">HTML, CSS, JavaScript</p></article>
+<article class="card"><h3>KawPeel Protects</h3><p>A front-end project focused on clean layout and a simple user experience.</p><p class="tags">HTML, CSS, JavaScript</p></article>
+</div>
+<p><a href="projects.html">All projects</a></p>
+</div></section>
+<section class="block tint"><div class="wrap">
+<h2>From the blog</h2>
+<ul class="postlist"><li><a href="blog/password-checkers.html"><span class="t">What a password strength checker can and cannot tell you</span><span class="d">Length, patterns, and why a green bar is not a guarantee.</span></a><time datetime="2026-12-11">2026-12-11</time></li><li><a href="blog/phishing-checks.html"><span class="t">Five checks before you click a link</span><span class="d">A short routine for spotting phishing messages.</span></a><time datetime="2026-12-11">2026-12-11</time></li></ul>
+<p><a href="blog/index.html">All posts</a></p>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<p>&copy; 2026 Kapil Dev Pudasaini. BSc Cybersecurity and Digital Forensics, ISMT College, Chitwan.</p>
+<p class="foot-links"><a href="privacy.html">Privacy policy</a> <a href="terms.html">Terms and conditions</a> <a href="https://github.com/thisiskawpeel" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/kapil-dev-pudasaini-51756534a" rel="noopener">LinkedIn</a></p>
+</div></footer>
+<script src="script.js"></script>
 </body>
 </html>
